@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decole | Relatório de Desenvolvimento do Aluno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="print-actions no-print">
+    <button id="printBtn">Exportar PDF</button>
+  </div>
+
+  <main class="report-page">
+    <header class="cover">
+      <div class="cover-top">
+        <img src="logo-decole.jpeg" alt="Decole Treinamento Profissional" class="brand-logo" />
+      </div>
+
+      <div class="cover-title">
+        <p class="eyebrow">Decole Treinamento Profissional</p>
+        <h1>Relatório de Desenvolvimento do Aluno</h1>
+        <p class="subtitle">Acompanhamento pedagógico mensal</p>
+      </div>
+
+      <section class="student-card">
+        <div>
+          <span>Aluno(a)</span>
+          <strong id="studentName">Kaylanne Sodré Mangiano</strong>
+        </div>
+        <div>
+          <span>Nível</span>
+          <strong id="studentLevel">Intermediário II</strong>
+        </div>
+        <div>
+          <span>Período avaliado</span>
+          <strong id="period">Junho/2026</strong>
+        </div>
+        <div>
+          <span>Professor(a)</span>
+          <strong id="teacher">Yasmin Vizeu</strong>
+        </div>
+      </section>
+
+      <section class="status-main status-good">
+        <span>Status atual</span>
+        <strong>🟦 Bom Desempenho</strong>
+        <p>Aluno dentro ou ligeiramente acima do esperado para o nível atual, com evolução constante e alguns pontos específicos para desenvolver.</p>
+      </section>
+    </header>
+
+    <section class="section-card overview-card">
+      <p class="section-kicker">Visão Geral</p>
+      <h2>Observações Pedagógicas</h2>
+      <p>Kaylanne é uma aluna dedicada, atenciosa e apresenta excelente capacidade de compreensão do idioma. Seu desempenho está de acordo com o esperado para uma aluna do nível Intermediário II, com destaque para as habilidades de <strong>listening</strong> e <strong>reading</strong>.</p>
+      <p>Em sala de aula, costuma apresentar uma postura mais reservada e silenciosa. Não interage com frequência com os colegas, a menos que a atividade demande participação direta, e mesmo nesses momentos tende a evitar a exposição sempre que possível.</p>
+      <p>Apesar disso, sua compreensão do conteúdo é bastante consistente. Kaylanne entende explicações, textos e atividades auditivas com muita segurança. O principal objetivo pedagógico daqui em diante será transformar essa compreensão em produção ativa, incentivando mais fala, escrita e participação.</p>
+      <p>Também foram identificadas algumas lacunas gramaticais que provavelmente não foram exercitadas com profundidade em etapas anteriores. Essas lacunas serão trabalhadas ao longo dos próximos módulos para que ela consiga se expressar com mais precisão, autonomia e confiança.</p>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Indicadores</p>
+          <h2>Indicadores de Desenvolvimento</h2>
+        </div>
+        <p class="heading-note">As porcentagens representam o desenvolvimento esperado para o nível atual, e não o conhecimento total do aluno.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card" data-percent="74">
+          <div class="skill-top"><h3>Listening</h3><strong>74%</strong></div>
+          <div class="bar"><span></span></div>
+          <p>Demonstra ótima compreensão auditiva para o nível Intermediário II, acompanhando explicações, diálogos e atividades propostas com segurança.</p>
+        </article>
+
+        <article class="skill-card" data-percent="81">
+          <div class="skill-top"><h3>Reading</h3><strong>81%</strong></div>
+          <div class="bar"><span></span></div>
+          <p>A leitura é uma de suas habilidades mais fortes. Consegue interpretar textos, identificar informações principais e compreender vocabulário em contexto.</p>
+        </article>
+
+        <article class="skill-card" data-percent="54">
+          <div class="skill-top"><h3>Grammar</h3><strong>54%</strong></div>
+          <div class="bar"><span></span></div>
+          <p>Apresenta algumas lacunas gramaticais que precisam ser retomadas e praticadas com mais frequência para fortalecer sua produção oral e escrita.</p>
+        </article>
+
+        <article class="skill-card" data-percent="64">
+          <div class="skill-top"><h3>Speaking</h3><strong>64%</strong></div>
+          <div class="bar"><span></span></div>
+          <p>Consegue se comunicar quando necessário, mas ainda precisa desenvolver mais confiança para participar espontaneamente e expressar ideias com naturalidade.</p>
+        </article>
+
+        <article class="skill-card" data-percent="56">
+          <div class="skill-top"><h3>Writing</h3><strong>56%</strong></div>
+          <div class="bar"><span></span></div>
+          <p>A escrita ainda precisa de mais prática ativa. O foco será transformar o conhecimento que ela já compreende em produção independente.</p>
+        </article>
+
+        <article class="skill-card" data-percent="58">
+          <div class="skill-top"><h3>Participação</h3><strong>58%</strong></div>
+          <div class="bar"><span></span></div>
+          <p>Participa quando solicitada, mas tende a evitar interações espontâneas. O objetivo será aumentar gradualmente sua segurança nas atividades em grupo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block split-grid">
+      <article class="section-card">
+        <p class="section-kicker">Pontos Fortes</p>
+        <h2>Habilidades Consolidadas</h2>
+        <ul class="check-list">
+          <li>Excelente compreensão por meio da leitura.</li>
+          <li>Ótima compreensão por meio da escuta.</li>
+          <li>Boa atenção durante as explicações em sala.</li>
+          <li>Capacidade de acompanhar conteúdos compatíveis com o nível Intermediário II.</li>
+          <li>Boa base de compreensão geral do idioma.</li>
+        </ul>
+      </article>
+
+      <article class="section-card accent-card">
+        <p class="section-kicker">Próximos Objetivos</p>
+        <h2>Plano de Desenvolvimento</h2>
+        <ul class="check-list">
+          <li>Aumentar a participação em atividades orais.</li>
+          <li>Desenvolver mais confiança para falar em inglês.</li>
+          <li>Praticar escrita de forma mais ativa e independente.</li>
+          <li>Revisar lacunas gramaticais importantes.</li>
+          <li>Transformar conhecimento passivo em comunicação ativa.</li>
+          <li>Preparar a aluna para o módulo Avançado da Decole.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section-card status-guide">
+      <p class="section-kicker">Classificação Pedagógica</p>
+      <h2>Como interpretar este status?</h2>
+      <p>A classificação abaixo não representa apenas notas ou quantidade de conteúdo aprendido. Ela considera o desenvolvimento geral do aluno durante o período avaliado, incluindo participação, frequência, comprometimento, evolução e desempenho nas habilidades trabalhadas em sala de aula.</p>
+
+      <div class="status-grid">
+        <article>
+          <strong>🟩 Excelente Desempenho</strong>
+          <p>Aluno acima do esperado para o nível atual. Participa ativamente das aulas, demonstra autonomia nos estudos e apresenta poucas dificuldades em relação aos conteúdos trabalhados.</p>
+        </article>
+        <article class="selected-status">
+          <strong>🟦 Bom Desempenho</strong>
+          <p>Aluno dentro ou ligeiramente acima do esperado para o nível atual. Apresenta evolução constante e bom aproveitamento das aulas, possuindo apenas alguns pontos específicos que ainda precisam ser desenvolvidos.</p>
+        </article>
+        <article>
+          <strong>🟨 Em Desenvolvimento</strong>
+          <p>Aluno apresenta progresso e acompanha os conteúdos propostos, porém possui lacunas importantes que exigem maior atenção, prática e acompanhamento.</p>
+        </article>
+        <article>
+          <strong>🟥 Atenção Pedagógica</strong>
+          <p>Aluno apresenta dificuldades significativas relacionadas à frequência, participação ou rendimento acadêmico. Requer acompanhamento mais próximo e ações específicas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="teacher-message section-card">
+      <p class="section-kicker">Mensagem da Professora</p>
+      <h2>A Message From Your Teacher</h2>
+      <p>Kaylanne,</p>
+      <p>Você é uma das melhores alunas da turma quando falamos de compreensão do inglês. Sua capacidade de entender textos, explicações e conteúdos auditivos é muito positiva e mostra que você possui uma base importante para continuar avançando.</p>
+      <p>Agora, o nosso principal objetivo será transformar essa compreensão em comunicação ativa. Isso significa praticar mais escrita, falar com mais frequência e participar mais das atividades, mesmo que aos poucos.</p>
+      <p>É normal que alunos do seu nível entendam mais do que conseguem expressar. Por isso, no módulo Avançado da Decole, vamos trabalhar para que você use com mais segurança aquilo que já sabe, desenvolvendo mais confiança, autonomia e naturalidade.</p>
+      <p>Você tem um ótimo potencial. Com mais prática ativa e participação, sua evolução pode ser ainda maior.</p>
+      <div class="signature">
+        <strong>Yasmin Vizeu</strong>
+        <span>Professora de Inglês | Decole Treinamento Profissional</span>
+      </div>
+    </section>
+
+    <footer class="report-footer">
+      <img src="logo-decole.jpeg" alt="Decole" />
+      <p>Este relatório foi elaborado com o objetivo de acompanhar o desenvolvimento acadêmico do aluno e orientar seus próximos passos de aprendizagem.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
